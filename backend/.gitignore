@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+
+# Environment Variables
+# This is critical to keep your API keys and DB URL secret!
+.env
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build output
+/dist
